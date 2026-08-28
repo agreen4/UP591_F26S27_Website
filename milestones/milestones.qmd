@@ -11,7 +11,7 @@ editor: source
 The table below outlines the major milestones you will complete to satisfy capstone components of the MUP program requirements. UP 591 is designed to help you successfully navigate preparing these deliverables:
 
 |  |  |
-|----------------------------------------|--------------------------------|
+|----|----|
 | **Deliverable** | **Due Date** |
 | [Workshop and Capstone Pathway Adoption](01_capstoneadoption.qmd) | 9/4/2026 |
 | [Plan of Study Update](02_planofstudy.qmd) | 9/4/2026 |

@@ -8,12 +8,12 @@ execute:
   freeze: auto
   
 website:
-  title: "UP 591: Capstone Seminar"
+  title: "UP 591: Professional Development Seminar"
   navbar:
     left:
       - href: index.qmd
         text: "Home"
-      - text: Capstone Seminar
+      - text: Professional Development Seminar
         menu:
         - href: syllabus/syllabus.qmd
           text: "Seminar Syllabus"
